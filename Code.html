@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Enhanced To-Do List</title>
+  <link rel="stylesheet" href="./style.css">
+  </head>
+<body>
+  <div class="todo-container">
+    <h1>✨ BusyBee</h1>
+   
+    <div class="progress-section">
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <div class="progress-text" id="progress-text">0% completed</div>
+    </div>
+   
+    <div class="stats">
+      <div class="stat-card">
+        <span class="stat-number" id="total-tasks">0</span>
+        <span class="stat-label">Total</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" id="completed-tasks">0</span>
+        <span class="stat-label">Done</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" id="pending-tasks">0</span>
+        <span class="stat-label">Pending</span>
+      </div>
+    </div>
+    <div class="search-section">
+      <input type="text" id="search-input" placeholder="🔍 Search tasks..." />
+    </div>
+   
+    <div class="input-section">
+      <div class="input-row">
+        <input type="text" id="task-input" placeholder="What needs to be done today?" />
+        <button id="add-btn">+ Add Task</button>
+      </div>
+      <div class="options-row">
+        <select class="priority-select" id="priority-select">
+          <option value="low">🟢 Low Priority</option>
+          <option value="medium">🟡 Medium Priority</option>
+          <option value="high">🔴 High Priority</option>
+        </select>
+        <input type="date" class="due-date-input" id="due-date-input" />
+      </div>
+    </div>
+   
+    <div class="filter-section">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="pending">Pending</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+      <button class="filter-btn" data-filter="overdue">Overdue</button>
+      <button class="filter-btn" data-filter="high">High Priority</button>
+    </div>
+   
+    <ul id="task-list"></ul>
+   
+    <div class="empty-state" id="empty-state" style="display: none;">
+      <p>🎉 No tasks yet! Add one above to get started.</p>
+    </div>
+   
+    <button class="clear-all" id="clear-all" style="display: none;">Clear All Completed</button>
+  </div>
+</body>
+<script src="./script.js"></script>
+</html>
